@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <title>ROMPPAO</title>
+  <defs>
+    <linearGradient id="azul" x2="0" y2="1">
+      <stop stop-color="#1067ed"/>
+      <stop offset="1" stop-color="#071945"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="26" fill="url(#azul)"/>
+  <g fill="#fff">
+    <path transform="translate(36 25) skewX(-10)" fill-rule="evenodd" d="M0 0H44Q72 0 72 23Q72 40 56 43Q68 46 69 60L71 81H42L40 61Q39 53 33 53H29V81H0ZM29 18V35H35Q43 35 43 26Q43 18 35 18Z"/>
+    <path d="M104 7Q101 22 86 23Q99 24 98 38Q102 24 116 22Q102 22 104 7Z"/>
+  </g>
+</svg>
